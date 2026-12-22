@@ -3,7 +3,7 @@
 Node-RED flow for the AMR Fleet Control and Testing dashboard (FlowFuse Dashboard 2.0).
 
 ## Contents
-- `flows/AMR_Fleet_Control_ANSCER.json`: the full flow (tab "AMR Fleet Control").
+- `flows/AMR_MQTT_Testing_Dasboard.json`: the full flow (tab "AMR Fleet Control").
 
 ## Pages
 Fleet home, Robot Status, Mission Builder, Auto-Loop, Chain Loops, Random Missions,
