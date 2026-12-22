@@ -23,8 +23,3 @@ Database, Settings, Checklists (Checklist Studio at `/checklists`, Zoho WorkDriv
 4. Enter the FMS settings in the Settings tab.
 5. Checklists: Zoho settings are entered in the Checklist Studio (⚙) and kept on the
    Node-RED computer in `~/.node-red/checklists/zoho.json`, not in this repository.
-
-## Notes
-- Connection: no data for 6 s → STALE, 30 s (or the robot reports OFFLINE) → OFFLINE.
-- Start charging steps can have a timer (⏱ min): Stop charging and the rest of the
-  mission are sent when it runs out.
