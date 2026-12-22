@@ -6,8 +6,9 @@ Node-RED flow for the ANSCER AMR Fleet Control dashboard (FlowFuse Dashboard 2.0
 - `flows/AMR_Fleet_Control_ANSCER.json`: the full flow (tab "AMR Fleet Control").
 
 ## Pages
-Fleet home, Robot Status, Mission Builder, Auto-Loop, Mission Logs, AMR Recovery
-(with teleop), Battery, Robot Analytics, Test Report, Database, Settings.
+Fleet home, Robot Status, Mission Builder, Auto-Loop, Chain Loops, Random Missions,
+Mission Logs, AMR Recovery (with teleop), Battery, Robot Analytics, Test Report,
+Database, Settings, Checklists (Checklist Studio at `/checklists`, Zoho WorkDrive).
 
 ## Requirements
 - Node-RED with `@flowfuse/node-red-dashboard` (1.30 or newer)
@@ -20,6 +21,8 @@ Fleet home, Robot Status, Mission Builder, Auto-Loop, Mission Logs, AMR Recovery
 3. Check the MongoDB config node (host, port, database `nodered`, authSource `admin`)
    and enter its password in Node-RED. Passwords and tokens are not stored in this repository.
 4. Enter the FMS settings in the Settings tab.
+5. Checklists: Zoho settings are entered in the Checklist Studio (⚙) and kept on the
+   Node-RED computer in `~/.node-red/checklists/zoho.json`, not in this repository.
 
 ## Notes
 - Connection: no data for 6 s → STALE, 30 s (or the robot reports OFFLINE) → OFFLINE.
