@@ -1,6 +1,6 @@
-# ANSCER AMR Fleet Control (Node-RED)
+# AMR MQTT Testing Dashboard (Node-RED)
 
-Node-RED flow for the ANSCER AMR Fleet Control dashboard (FlowFuse Dashboard 2.0).
+Node-RED flow for the AMR Fleet Control and Testing dashboard (FlowFuse Dashboard 2.0).
 
 ## Contents
 - `flows/AMR_Fleet_Control_ANSCER.json`: the full flow (tab "AMR Fleet Control").
